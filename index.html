@@ -1,337 +1,181 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rawayan Green | Connecting Possibilities</title>
-<meta name="description" content="Rawayan Green mengubah limbah industri pati aren di Rancakalong, Sumedang, menjadi produk bernilai ekonomi: pakan ternak, briket, geoblanket, hydroseed, dan lainnya.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600&family=Bebas+Neue&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="description" content="Rawayan Green explores practical circular-economy pathways for agricultural residues, starting with sugar palm processing waste in Indonesia.">
+<meta name="theme-color" content="#26382F">
+<title>Rawayan Green — Connecting Possibilities</title>
 <style>
-  :root{
-    --tua:#224733;
-    --sage:#4b7964;
-    --putih:#ffffff;
-    --abu:#f2f3f1;
-    --garis:#d9dcd8;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:'Figtree',system-ui,sans-serif;
-    font-size:17px;line-height:1.65;
-    color:var(--tua);background:var(--putih);
-  }
-  a{color:inherit}
-  a:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-  h1,h2,h3{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.02em;line-height:1}
-
-  /* header */
-  header{border-bottom:1px solid var(--garis)}
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:1080px;margin:0 auto}
-  .lockup{display:flex;align-items:center;gap:12px;text-decoration:none}
-  .lockup svg{width:44px;height:44px;flex:none}
-  .lockup b{display:block;font-family:'Bebas Neue';font-weight:400;font-size:26px;letter-spacing:.06em;line-height:1}
-  .lockup b i{font-style:normal;color:var(--sage)}
-  .lockup span{display:block;font-family:'Antonio';font-size:13px;letter-spacing:.12em;color:var(--sage);line-height:1.2}
-  nav{display:flex;gap:22px;font-size:15px;font-weight:500}
-  nav a{text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
-  nav a:hover{border-bottom-color:var(--sage)}
-  @media (max-width:720px){nav{display:none}}
-
-  /* hero */
-  .hero{padding:72px 0 0;background:var(--putih)}
-  .hero h1{font-size:clamp(52px,9.5vw,118px);max-width:11em}
-  .hero h1 span{color:var(--sage)}
-  .hero p.lead{max-width:36em;margin-top:28px;font-size:19px}
-  .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-  .btn{display:inline-block;padding:13px 24px;border-radius:2px;font-weight:600;text-decoration:none;border:2px solid var(--tua)}
-  .btn.utama{background:var(--tua);color:var(--putih)}
-  .btn.utama:hover{background:var(--sage);border-color:var(--sage)}
-  .btn.polos:hover{background:var(--tua);color:var(--putih)}
-  .jembatan{display:block;width:100%;height:auto;margin-top:56px}
-
-  /* sections */
-  section{padding:88px 0}
-  section.abu{background:var(--abu)}
-  section.tua{background:var(--tua);color:var(--putih)}
-  section.tua .sub{color:#fff}
-  h2{font-size:clamp(38px,5.5vw,64px);max-width:14em}
-  .sub{margin-top:18px;max-width:38em;color:var(--tua)}
-  .head{margin-bottom:44px}
-
-  /* fractions */
-  .fraksi{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid var(--tua)}
-  .fraksi > div{padding:24px 20px 8px 0;border-right:1px solid var(--garis);padding-left:20px}
-  .fraksi > div:first-child{padding-left:0}
-  .fraksi > div:last-child{border-right:0}
-  .fraksi h3{font-size:28px;margin-bottom:10px}
-  .fraksi p{font-size:15.5px}
-  .fraksi .jadi{margin-top:14px;font-weight:600;color:var(--sage)}
-  @media (max-width:860px){
-    .fraksi{grid-template-columns:1fr 1fr}
-    .fraksi > div{padding:22px 16px 12px 0!important;border-right:0;border-bottom:1px solid var(--garis)}
-  }
-  @media (max-width:520px){.fraksi{grid-template-columns:1fr}}
-
-  /* pathways */
-  .jalur{border-top:3px solid var(--tua)}
-  .baris{display:grid;grid-template-columns:230px 1fr 210px;gap:24px;padding:22px 0;border-bottom:1px solid var(--garis);align-items:start}
-  .baris h3{font-size:30px}
-  .baris p{font-size:16px}
-  .status{font-weight:600;font-size:14.5px;color:var(--sage);line-height:1.4}
-  .status::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--sage);margin-right:8px}
-  .status.awal::before{background:transparent;border:2px solid var(--sage)}
-  @media (max-width:760px){
-    .baris{grid-template-columns:1fr;gap:6px}
-  }
-  .catatan{margin-top:28px;max-width:44em;font-size:15.5px}
-  .jangka{margin-top:56px}
-  .jangka h3{font-size:30px;margin-bottom:8px}
-  .jangka ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-  .jangka li{border:1.5px solid var(--sage);padding:7px 16px;border-radius:2px;font-weight:500;font-size:15.5px}
-
-  /* biogas */
-  .dua{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-  @media (max-width:820px){.dua{grid-template-columns:1fr;gap:28px}}
-  .dua p+p{margin-top:16px}
-  .tua .dua p{color:#fff}
-
-  /* lokasi */
-  .fakta{list-style:none;border-top:3px solid var(--tua)}
-  .fakta li{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid var(--garis)}
-  .fakta li span:first-child{font-weight:600}
-  .fakta li span:last-child{text-align:right}
-
-  /* contact */
-  .kontak a.besar{display:inline-block;margin-top:22px;font-family:'Bebas Neue';font-size:clamp(32px,5vw,52px);letter-spacing:.03em;text-decoration:none;border-bottom:3px solid var(--sage)}
-  .kontak a.besar:hover{background:var(--tua);color:var(--putih);border-bottom-color:var(--tua)}
-  .daftar{margin-top:30px;list-style:none;max-width:38em}
-  .daftar li{padding:10px 0;border-bottom:1px solid var(--garis)}
-  .daftar li b{font-weight:600}
-
-  footer{background:var(--tua);color:var(--putih);padding:44px 0 36px}
-  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:end}
-  footer .tag{font-family:'Antonio';letter-spacing:.14em;font-size:15px}
-  footer .nama{font-family:'Bebas Neue';font-size:32px;letter-spacing:.06em;line-height:1}
-  footer a{margin-right:18px;font-size:15px}
-  footer small{display:block;width:100%;font-size:13.5px;opacity:.85;margin-top:8px}
+:root{--forest:#26382F;--forest2:#344A3D;--cream:#F4F1E8;--paper:#FBFAF6;--sage:#A5B39F;--earth:#96775C;--ink:#202720;--muted:#667168;--line:#D9DED5;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(251,250,246,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(38,56,47,.1)}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.07em;font-size:13px}.brand img{width:58px;height:58px;object-fit:contain}.links{display:flex;gap:24px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#526056}.links a:hover{color:var(--earth)}.nav-right{display:flex;align-items:center;gap:18px}.lang{display:flex;border:1px solid var(--line);padding:3px;border-radius:3px}.lang button{border:0;background:transparent;color:var(--muted);padding:7px 9px;font-size:10px;font-weight:800;letter-spacing:.08em;cursor:pointer}.lang button.active{background:var(--forest);color:var(--cream)}.menu{display:none;background:none;border:0;font-size:24px;color:var(--forest)}
+.hero{background:var(--forest);color:var(--cream);position:relative;overflow:hidden;min-height:590px;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;width:680px;height:680px;border:1px solid rgba(244,241,232,.13);border-radius:50%;right:-170px;top:-270px;box-shadow:0 0 0 54px rgba(244,241,232,.025),0 0 0 110px rgba(244,241,232,.02)}
+.hero-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:52px;align-items:center;padding:72px 0;position:relative;z-index:1}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage);font-weight:700}.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(44px,5.5vw,72px);line-height:1.04;letter-spacing:-.04em;margin:22px 0}.hero h1 em{color:#B8C4B1;font-weight:400}.hero p{max-width:570px;color:#D6DED4;font-size:17px;line-height:1.75;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border:1px solid var(--sage);font-size:10px;text-transform:uppercase;letter-spacing:.12em;font-weight:700;transition:.2s}.btn.primary{background:var(--cream);color:var(--forest);border-color:var(--cream)}.btn:hover{transform:translateY(-2px)}.hero-photo{height:430px;position:relative}.hero-photo img{width:100%;height:100%;object-fit:cover;filter:saturate(.8)}.hero-photo:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid rgba(244,241,232,.45);pointer-events:none}.photo-caption{font-size:10px;color:#D6DED4;letter-spacing:.12em;text-transform:uppercase;margin-top:22px}
+section{padding:88px 0}.section-top{display:grid;grid-template-columns:1fr 2fr;gap:40px;margin-bottom:44px}.kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--earth);font-weight:800}.section-top h2{font-family:Georgia,serif;font-size:clamp(34px,4vw,50px);line-height:1.12;font-weight:400;letter-spacing:-.03em;margin:12px 0}.section-top p{max-width:690px;color:var(--muted);font-size:15px;margin:12px 0 0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.statement{font-family:Georgia,serif;font-size:clamp(28px,3vw,40px);line-height:1.3;color:var(--forest)}.bodycopy{color:var(--muted);font-size:15px}.principles{border-top:1px solid var(--line)}.principle{display:grid;grid-template-columns:54px 1fr;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}.num{font-family:Georgia,serif;color:var(--earth);font-size:22px}.principle h3{margin:0 0 4px;font-size:14px}.principle p{margin:0;color:var(--muted);font-size:13px}
+.focus{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--paper);padding:28px;min-height:240px;border:1px solid #E5E5DC;position:relative}.card .index{font-size:10px;letter-spacing:.15em;color:var(--earth);font-weight:800}.card h3{font-family:Georgia,serif;font-size:25px;font-weight:400;line-height:1.18;color:var(--forest);margin:32px 0 12px}.card p{font-size:13px;color:var(--muted);margin:0}.card:after{content:"";position:absolute;bottom:0;left:28px;width:36px;height:3px;background:var(--sage)}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}.shot{position:relative;overflow:hidden;background:#e6e5dc;min-height:230px}.shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.shot:hover img{transform:scale(1.035)}.shot.large{grid-column:span 7;min-height:390px}.shot.tall{grid-column:span 5;min-height:390px}.shot.small{grid-column:span 4;min-height:250px}.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 15px;background:linear-gradient(transparent,rgba(18,29,22,.82));color:white;font-size:11px;letter-spacing:.04em}
+.method-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.step{padding:26px 22px 28px 0;border-right:1px solid var(--line);margin-right:22px}.step:last-child{border:0;margin:0}.step span{font-family:Georgia,serif;color:var(--earth);font-size:28px}.step h3{font-size:14px;margin:18px 0 8px}.step p{font-size:12px;color:var(--muted);margin:0}
+.work{background:var(--forest);color:var(--cream)}.work .section-top p{color:#CFD8CE}.work .kicker{color:var(--sage)}.work-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}.work h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1.12;margin:10px 0 20px}.work p{color:#D1D9D0}.work-list{border-top:1px solid rgba(244,241,232,.25)}.work-item{padding:17px 0;border-bottom:1px solid rgba(244,241,232,.25);display:flex;justify-content:space-between;gap:18px;font-size:13px}.work-item span:last-child{color:var(--sage);font-size:10px;text-transform:uppercase;letter-spacing:.1em;white-space:nowrap}
+.impact{background:#E9EDE5}.impact-box{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.impact-quote{font-family:Georgia,serif;font-size:clamp(30px,4vw,48px);line-height:1.18;color:var(--forest)}.impact-copy{color:#58645B;font-size:14px}.note{border-left:3px solid var(--earth);padding:12px 16px;margin-top:22px;font-size:11px;color:#667168;background:rgba(255,255,255,.42)}
+.contact{background:var(--paper)}.contact-inner{background:var(--cream);padding:48px;display:flex;align-items:center;justify-content:space-between;gap:32px}.contact h2{font-family:Georgia,serif;font-weight:400;font-size:40px;color:var(--forest);margin:8px 0}.contact p{color:var(--muted);margin:0}.contact-details{display:flex;flex-direction:column;gap:10px;min-width:245px;font-size:13px}.contact-details a{color:var(--forest);border-bottom:1px solid var(--line);padding-bottom:7px}.contact-details a:hover{color:var(--earth)}.contact-details span{font-size:11px;color:var(--muted);letter-spacing:.04em}
+footer{background:#1D2A23;color:#D8E0D6;padding:28px 0;font-size:10px;letter-spacing:.08em}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot span:last-child{color:#A5B39F}
+@media(max-width:900px){.links{gap:13px}.hero-grid{gap:30px}.hero-photo{height:360px}}
+@media(max-width:760px){.wrap{width:min(100% - 36px,600px)}.nav{min-height:68px}.brand img{width:48px;height:48px}.menu{display:block}.nav-right{gap:12px}.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:18px 24px 24px;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.links.open{display:flex}.hero-grid{grid-template-columns:1fr;padding:64px 0 74px}.hero-photo{height:300px;order:-1}.hero h1{font-size:48px}.hero p{font-size:15px}.section-top,.about-grid,.work-grid,.impact-box{grid-template-columns:1fr;gap:20px}.section-top{margin-bottom:30px}section{padding:66px 0}.cards{grid-template-columns:1fr}.card{min-height:200px}.card h3{margin-top:24px}.gallery{grid-template-columns:1fr 1fr}.shot.large,.shot.tall{grid-column:span 2;min-height:270px}.shot.small{grid-column:span 1;min-height:190px}.method-grid{grid-template-columns:1fr 1fr}.step{margin-right:16px;padding:22px 12px 22px 0}.step:nth-child(2){border-right:0}.step:nth-child(3){border-top:1px solid var(--line)}.step:nth-child(4){border-top:1px solid var(--line);border-right:0}.work-grid{gap:28px}.contact-inner{padding:30px;display:block}.contact h2{font-size:34px}.contact .btn{margin-top:24px}.contact-details{margin-top:26px}.foot{display:block}.foot span{display:block;margin:5px 0}}
 </style>
 </head>
 <body>
-
 <header>
-  <div class="bar">
-    <a class="lockup" href="#atas" aria-label="Rawayan Green, ke atas halaman">
-      <svg viewBox="0 0 64 64" role="img" aria-hidden="true">
-        <circle cx="32" cy="32" r="30" fill="none" stroke="#224733" stroke-width="3"/>
-        <path d="M8 36 Q32 12 56 36" fill="none" stroke="#224733" stroke-width="3.5" stroke-linecap="round"/>
-        <path d="M8 36 H56" stroke="#224733" stroke-width="3.5" stroke-linecap="round"/>
-        <path d="M32 24 V36" stroke="#224733" stroke-width="3"/>
-        <path d="M32 24 C32 17 38 15 42 16 C42 22 38 26 32 24Z" fill="#4b7964"/>
-        <path d="M13 44 Q20 41 27 44 T41 44 T51 44" fill="none" stroke="#4b7964" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M17 50 Q24 47 31 50 T45 50" fill="none" stroke="#4b7964" stroke-width="2.5" stroke-linecap="round"/>
-      </svg>
-      <div>
-        <b>RAWAYAN <i>GREEN</i></b>
-        <span>Connecting Possibilities</span>
-      </div>
-    </a>
-    <nav aria-label="Navigasi utama">
-      <a href="#masalah">Bahan baku</a>
-      <a href="#jalur">Jalur produk</a>
-      <a href="#biogas">Pengeringan</a>
-      <a href="#lokasi">Lokasi</a>
-      <a href="#kolaborasi">Kolaborasi</a>
-    </nav>
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="Rawayan Green home"><img src="assets/rawayan-green-logo.png" alt="Rawayan Green official logo"><span>RAWAYAN GREEN</span></a>
+  <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+  <div class="nav-right">
+   <nav class="links"><a href="#about" data-i18n="navAbout">About</a><a href="#focus" data-i18n="navFocus">Focus</a><a href="#field" data-i18n="navField">Fieldwork</a><a href="#approach" data-i18n="navApproach">Approach</a><a href="#development" data-i18n="navDevelopment">Development</a><a href="#contact" data-i18n="navContact">Contact</a></nav>
+   <div class="lang" aria-label="Choose language"><button class="active" type="button" data-lang="en">EN</button><button type="button" data-lang="id">ID</button></div>
   </div>
+ </div>
 </header>
-
-<main id="atas">
-<div class="hero">
+<main id="top">
+ <section class="hero">
+  <div class="wrap hero-grid">
+   <div>
+    <div class="eyebrow" data-i18n="eyebrow">Circular economy · Indonesia</div>
+    <h1 data-i18n="heroTitle">Turning overlooked resources into <em>new possibilities.</em></h1>
+    <p data-i18n="heroText">We explore practical ways to transform underutilized agricultural resources into new materials, products, and economic opportunities.</p>
+    <div class="actions"><a class="btn primary" href="#focus" data-i18n="heroCta1">Explore our work</a><a class="btn" href="#about" data-i18n="heroCta2">Who we are</a></div>
+    <div class="photo-caption" data-i18n="heroCaption">Field documentation · Sugar palm starch processing · Rancakalong</div>
+   </div>
+   <div class="hero-photo"><img src="assets/field-residue-pile.jpeg" alt="Sugar palm starch processing residue at a village processing site in Rancakalong"></div>
+  </div>
+ </section>
+ <section id="about">
   <div class="wrap">
-    <h1>Mengubah beban lingkungan menjadi <span>nilai ekonomi</span></h1>
-    <p class="lead">Rawayan Green mengolah limbah industri pati aren di Rancakalong, Sumedang, menjadi bahan pakan, bahan bakar padat, dan material rekayasa lahan. Kami menjual produk, dan sedang menguji tiap jalurnya satu per satu.</p>
-    <div class="cta">
-      <a class="btn utama" href="#kolaborasi">Ajak kami bekerja sama</a>
-      <a class="btn polos" href="#jalur">Lihat jalur produk</a>
+   <div class="section-top"><div><div class="kicker" data-i18n="aboutKicker">01 / About us</div><h2 data-i18n="aboutTitle">Rooted in real needs. Built around possibility.</h2></div><p data-i18n="aboutText">Rawayan Green is an Indonesia-based venture exploring circular-economy solutions through the valorization of agricultural residues. We start by understanding local resources and production realities, then develop and test practical pathways to create added value.</p></div>
+   <div class="about-grid">
+    <div class="statement" data-i18n="statement">A resource is not the end of a process. It can be the beginning of another one.</div>
+    <div class="principles">
+     <div class="principle"><div class="num">01</div><div><h3 data-i18n="p1Title">Grounded in local context</h3><p data-i18n="p1Text">We work from the realities of agricultural processing, available materials, and the people behind them.</p></div></div>
+     <div class="principle"><div class="num">02</div><div><h3 data-i18n="p2Title">Experiment-led development</h3><p data-i18n="p2Text">We use research, material testing, and small-scale trials to understand what can work.</p></div></div>
+     <div class="principle"><div class="num">03</div><div><h3 data-i18n="p3Title">Economic value creation</h3><p data-i18n="p3Text">We look for pathways that connect resource efficiency with viable products and business opportunities.</p></div></div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="focus" id="focus">
+  <div class="wrap">
+   <div class="section-top"><div><div class="kicker" data-i18n="focusKicker">02 / Areas of focus</div><h2 data-i18n="focusTitle">From residue to resource.</h2></div><p data-i18n="focusText">Our development work focuses on agricultural by-products that are often underutilized. We are investigating how these materials can support new value chains.</p></div>
+   <div class="cards">
+    <article class="card"><div class="index">01 / BIOMASS</div><h3 data-i18n="card1Title">Biomass &amp; bio-based materials</h3><p data-i18n="card1Text">Exploring the conversion of agricultural residues, including sugar palm processing waste, into biomass-based products and material applications.</p></article>
+    <article class="card"><div class="index">02 / BIORESOURCE</div><h3 data-i18n="card2Title">Resource utilization</h3><p data-i18n="card2Text">Studying practical uses for different residue streams and how local processing systems can generate additional value.</p></article>
+    <article class="card"><div class="index">03 / APPLIED R&amp;D</div><h3 data-i18n="card3Title">Applied cultivation</h3><p data-i18n="card3Text">Exploring the use of agricultural residues as cultivation substrates, including early-stage work with straw mushroom systems.</p></article>
+   </div>
+  </div>
+ </section>
+ <section id="field">
+  <div class="wrap">
+   <div class="section-top"><div><div class="kicker" data-i18n="fieldKicker">03 / Field documentation</div><h2 data-i18n="fieldTitle">The material, the process, the prototypes.</h2></div><p data-i18n="fieldText">A look at the sugar palm starch processing context, residue fractions observed in the field, and early material experiments. These are documentary photographs from the work—not stock imagery.</p></div>
+   <div class="gallery">
+    <figure class="shot large"><img src="assets/field-screening.webp" alt="Fine screening equipment in a sugar palm starch processing facility"><figcaption data-i18n="cap1">Fine screening stage · Aren starch processing</figcaption></figure>
+    <figure class="shot tall"><img src="assets/field-pak-momon.webp" alt="Local processor handling fibrous sugar palm residue"><figcaption data-i18n="cap2">Residue handling at the processing site</figcaption></figure>
+    <figure class="shot small"><img src="assets/field-grating.webp" alt="Sugar palm trunk grating and fiber processing machine"><figcaption data-i18n="cap3">Aren trunk grating process</figcaption></figure>
+    <figure class="shot small"><img src="assets/sample-settled-residue.webp" alt="Settled residue from the starch processing tank"><figcaption data-i18n="cap4">Settled residue fraction</figcaption></figure>
+    <figure class="shot small"><img src="assets/sample-fine-pith.webp" alt="Fine pith residue sample"><figcaption data-i18n="cap5">Fine pith / empulur sample</figcaption></figure>
+    <figure class="shot small"><img src="assets/sample-wet-pith.webp" alt="Wet pith residue sample"><figcaption data-i18n="cap6">Wet pith sample</figcaption></figure>
+    <figure class="shot small"><img src="assets/prototype-fiber-weave.webp" alt="Handmade woven sheet prototype from sugar palm residue fiber"><figcaption data-i18n="cap7">Fiber sheet experiment</figcaption></figure>
+    <figure class="shot small"><img src="assets/prototype-briquette.webp" alt="Early biomass briquette prototype from sugar palm residue"><figcaption data-i18n="cap8">Early briquette prototype</figcaption></figure>
+   </div>
+  </div>
+ </section>
+ <section id="approach">
+  <div class="wrap">
+   <div class="section-top"><div><div class="kicker" data-i18n="approachKicker">04 / Our approach</div><h2 data-i18n="approachTitle">Small trials. Useful evidence. Better decisions.</h2></div><p data-i18n="approachText">We develop through a practical cycle that connects field observations with technical testing and market learning. Each stage is intended to reduce uncertainty before scaling.</p></div>
+   <div class="method-grid">
+    <div class="step"><span>01</span><h3 data-i18n="step1Title">Understand</h3><p data-i18n="step1Text">Map local residue streams, processing practices, and unmet needs.</p></div>
+    <div class="step"><span>02</span><h3 data-i18n="step2Title">Test</h3><p data-i18n="step2Text">Characterize materials and explore technical applications through trials.</p></div>
+    <div class="step"><span>03</span><h3 data-i18n="step3Title">Validate</h3><p data-i18n="step3Text">Assess product performance, user needs, and potential commercial fit.</p></div>
+    <div class="step"><span>04</span><h3 data-i18n="step4Title">Develop</h3><p data-i18n="step4Text">Build partnerships and repeatable models for responsible growth.</p></div>
+   </div>
+  </div>
+ </section>
+ <section class="work" id="development">
+  <div class="wrap">
+   <div class="work-grid">
+    <div><div class="kicker" data-i18n="devKicker">05 / Current development</div><h2 data-i18n="devTitle">Building evidence, one material at a time.</h2><p data-i18n="devText">Our current exploration includes sugar palm processing residues and other locally available agricultural by-products. The work is at a development and validation stage.</p></div>
+    <div class="work-list">
+     <div class="work-item"><span data-i18n="work1">Sugar palm residue characterization</span><span data-i18n="statusResearch">Research</span></div>
+     <div class="work-item"><span data-i18n="work2">Biomass product pathways</span><span data-i18n="statusDevelopment">Development</span></div>
+     <div class="work-item"><span data-i18n="work3">Residue-based mushroom cultivation</span><span data-i18n="statusExploration">Exploration</span></div>
+     <div class="work-item"><span data-i18n="work4">Small-scale process monitoring</span><span data-i18n="statusPrototyping">Prototyping</span></div>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="impact">
+  <div class="wrap impact-box">
+   <div class="impact-quote" data-i18n="impactQuote">Circular economy should create value where resources already exist.</div>
+   <div class="impact-copy"><div class="kicker" data-i18n="impactKicker">06 / Our direction</div><p data-i18n="impactText">We aim to connect resource efficiency with local economic opportunity: making better use of agricultural residues, supporting new applications, and building pathways that can be tested and improved with partners.</p><div class="note" data-i18n="note">We distinguish ongoing exploration from validated outcomes. Performance, impact, and commercial claims will be shared as supporting evidence becomes available.</div></div>
+  </div>
+ </section>
+ <section class="contact" id="contact">
+  <div class="wrap">
+   <div class="contact-inner">
+     <div>
+      <div class="kicker" data-i18n="contactKicker">07 / Connect with us</div>
+      <h2 data-i18n="contactTitle">Let's explore possibilities.</h2>
+      <p data-i18n="contactText">We welcome conversations with research, industry, and ecosystem partners.</p>
+     </div>
+     <div class="contact-details">
+      <a href="mailto:rawayan9green@gmail.com">rawayan9green@gmail.com</a>
+      <a href="https://www.instagram.com/rawayan_green/" target="_blank" rel="noopener">Instagram · @rawayan_green ↗</a>
+      <span data-i18n="contactLinkedInNote">LinkedIn profile coming soon</span>
+     </div>
     </div>
   </div>
-  <div class="wrap">
-    <svg class="jembatan" viewBox="0 0 1000 220" role="img" aria-label="Ilustrasi jembatan dari limbah aren di tepi kiri menuju nilai ekonomi di tepi kanan, dengan dua garis air di bawahnya">
-      <!-- tepi kiri & kanan -->
-      <path d="M0 150 H170 V220 H0Z" fill="#224733"/>
-      <path d="M830 150 H1000 V220 H830Z" fill="#224733"/>
-      <!-- lengkung jembatan -->
-      <path d="M170 150 Q500 -40 830 150" fill="none" stroke="#224733" stroke-width="10" stroke-linecap="round"/>
-      <path d="M170 150 H830" stroke="#224733" stroke-width="10"/>
-      <path d="M500 55 V150" stroke="#224733" stroke-width="6"/>
-      <path d="M330 94 V150 M670 94 V150 M415 66 V150 M585 66 V150" stroke="#224733" stroke-width="3"/>
-      <!-- daun kecil di tiang -->
-      <path d="M500 55 C500 22 530 12 556 16 C556 44 534 62 500 55Z" fill="#4b7964"/>
-      <!-- air -->
-      <path d="M190 182 Q250 170 310 182 T430 182 T550 182 T670 182 T810 182" fill="none" stroke="#4b7964" stroke-width="5" stroke-linecap="round"/>
-      <path d="M240 206 Q300 194 360 206 T480 206 T600 206 T760 206" fill="none" stroke="#4b7964" stroke-width="5" stroke-linecap="round"/>
-      <!-- label -->
-      <text x="85" y="186" text-anchor="middle" font-family="Bebas Neue" font-size="26" letter-spacing="1.5" fill="#fff">LIMBAH AREN</text>
-      <text x="915" y="186" text-anchor="middle" font-family="Bebas Neue" font-size="26" letter-spacing="1.5" fill="#fff">NILAI EKONOMI</text>
-    </svg>
-  </div>
-</div>
-
-<section id="masalah">
-  <div class="wrap">
-    <div class="head">
-      <h2>Satu bak pati, empat sisa yang berbeda</h2>
-      <p class="sub">Di sentra pengolahan pati aren (heleran), ampas dan air bekas cucian dibuang langsung ke sungai. Setelah kami pilah, ternyata ada empat fraksi dengan sifat yang berbeda, jadi masing-masing punya peluang pemanfaatan sendiri.</p>
-    </div>
-    <div class="fraksi">
-      <div>
-        <h3>Serat kasar</h3>
-        <p>Sisa parutan batang aren yang berserat panjang.</p>
-        <p class="jadi">Briket, geoblanket, hydroseed, media tanam jamur</p>
-      </div>
-      <div>
-        <h3>Empulur halus</h3>
-        <p>Ampas halus dari perasan kedua. Peternak sekitar sudah biasa memintanya untuk pakan.</p>
-        <p class="jadi">Campuran pakan ruminansia</p>
-      </div>
-      <div>
-        <h3>Endapan bak</h3>
-        <p>Ampas yang mengendap di dasar bak pengendapan pati.</p>
-        <p class="jadi">Perekat briket, bahan biogas</p>
-      </div>
-      <div>
-        <h3>Limbah cair</h3>
-        <p>Air sisa endapan yang selama ini mengalir ke sungai.</p>
-        <p class="jadi">Bioflok cacing tubifex, bioetanol</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="jalur" class="abu">
-  <div class="wrap">
-    <div class="head">
-      <h2>Jalur produk prioritas</h2>
-      <p class="sub">Semua jalur di bawah ini masih tahap validasi. Kami mencantumkan statusnya apa adanya, supaya mitra tahu persis apa yang sudah dan belum terbukti.</p>
-    </div>
-    <div class="jalur">
-      <div class="baris">
-        <h3>Empulur halus untuk pakan</h3>
-        <p>Campuran pakan untuk ternak ruminansia dari ampas halus aren. Peminatnya sudah ada, dan data nutrisi sedang kami kumpulkan.</p>
-        <div class="status">Uji laboratorium (proksimat) berjalan</div>
-      </div>
-      <div class="baris">
-        <h3>Briket</h3>
-        <p>Briket arang dari serat kasar dengan perekat endapan bak. Pabrik tekstil mitra bersedia secara lisan menjadi tempat uji co-firing, bila briket lolos standar minimal.</p>
-        <div class="status">Prototipe ada, menunggu uji lab</div>
-      </div>
-      <div class="baris">
-        <h3>Geoblanket</h3>
-        <p>Lembaran anyaman serat aren untuk pengendalian erosi dan penghijauan lahan.</p>
-        <div class="status">Uji coba pemintalan serat di mesin</div>
-      </div>
-      <div class="baris">
-        <h3>Hydroseed</h3>
-        <p>Serat aren sebagai bahan hydroseeding. Serat kasar masih mengandung empulur, sehingga pemisahannya perlu dikaji.</p>
-        <div class="status awal">Riset kelayakan baru dimulai</div>
-      </div>
-      <div class="baris">
-        <h3>Cacing tubifex</h3>
-        <p>Bioflok cacing sutra dari limbah cair, sekaligus untuk mengolah air buangan sebelum sampai ke sungai.</p>
-        <div class="status awal">Tahap rancangan uji coba</div>
-      </div>
-    </div>
-    <p class="catatan">Selain itu, kami melihat peluang media tanam jamur (tiram dan merang) dari serat kasar. Jamur memang tumbuh alami di tumpukan ampas, tetapi jalur ini belum kami uji secara terukur.</p>
-
-    <div class="jangka">
-      <h3>Riset jangka panjang</h3>
-      <p class="sub" style="margin-top:0">Sudah ada penelitian di bidang ini, tetapi validasi dan fabrikasinya mahal. Kami belum menjadikannya produk.</p>
-      <ul>
-        <li>Hidrogel dari empulur</li>
-        <li>Bioetanol</li>
-        <li>Bioselulosa</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="biogas" class="tua">
-  <div class="wrap">
-    <div class="dua">
-      <div>
-        <h2>Biogas sebagai pengering, bukan barang dagangan</h2>
-      </div>
-      <div>
-        <p>Ampas aren sangat basah, dan itu masalah terbesar dalam mengolahnya. Kami ingin memakai biogas dari endapan bak dan limbah cair, dengan limbah tahu sebagai campuran awal, untuk mengeringkan ampas dan menggerakkan mesin heleran.</p>
-        <p>Bagi pemilik heleran, manfaatnya konkret: pengeluaran solar berkurang. Gagasan ini belum terbukti, jadi langkah pertamanya adalah digester kecil sekitar 20 liter sebagai percobaan, lalu validasi ilmiah.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="lokasi">
-  <div class="wrap">
-    <div class="dua">
-      <div>
-        <h2>Berawal dari Rancakalong</h2>
-        <p class="sub">Kami bekerja langsung bersama pengolah pati aren di Sumedang. Kabupaten Sumedang menjadi tuan rumah pertama dan lokasi percontohan, sebelum model ini bisa dibawa ke sentra aren lain di Jawa Barat.</p>
-      </div>
-      <ul class="fakta">
-        <li><span>Lokasi pilot</span><span>Desa Sukamaju, Rancakalong, Sumedang</span></li>
-        <li><span>Heleran di desa</span><span>7 unit, berjalan sendiri-sendiri</span></li>
-        <li><span>Usia heleran</span><span>Lebih dari 50 tahun beroperasi</span></li>
-        <li><span>Mitra lokal</span><span>Pemilik heleran dan warga setempat</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section id="pendiri" class="abu">
-  <div class="wrap">
-    <div class="dua">
-      <div>
-        <h2>Dibangun oleh orang lapangan</h2>
-      </div>
-      <div>
-        <p><b>Mella Marlina Roosdinar</b> adalah pendiri Rawayan Green. Ia telah bekerja lebih dari 20 tahun di bidang kewirausahaan, riset lapangan, kerja komunitas, dan isu lingkungan, termasuk lebih dari 20 produksi dokumenter tentang isu agraria, lingkungan, dan sosial.</p>
-        <p>Rawayan Green adalah finalis 5 besar Aksara Jabar 2026 dengan predikat <i>The Most Resilient &amp; Impactful Idea</i>.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="kolaborasi" class="kontak">
-  <div class="wrap">
-    <h2>Mari bicara</h2>
-    <p class="sub">Kami sedang mencari pihak yang mau menguji, membeli, atau mendukung salah satu jalur di atas. Pesan lewat Instagram, kami balas langsung.</p>
-    <a class="besar" href="https://instagram.com/rawayan_green" rel="noopener">@rawayan_green</a>
-    <ul class="daftar">
-      <li><b>Pembeli dan pengguna</b>: peternak, produsen pakan, dan industri yang butuh bahan bakar padat</li>
-      <li><b>Laboratorium dan peneliti</b>: untuk uji briket, hydromulch, dan limbah cair</li>
-      <li><b>Pemerintah dan BUMD</b>: sebagai tuan rumah, pilot, dan penyokong tiap jalur</li>
-      <li><b>Pendukung uji lab</b>: gantungan kunci tulip rajut buatan tangan, bayar seikhlasnya, hasilnya untuk biaya uji lab. Kampanye sampai akhir Desember 2026, pesan lewat Instagram.</li>
-    </ul>
-  </div>
-</section>
+ </section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div>
-      <div class="nama">RAWAYAN GREEN</div>
-      <div class="tag">CONNECTING POSSIBILITIES</div>
-    </div>
-    <div>
-      <a href="https://instagram.com/rawayan_green" rel="noopener">Instagram</a>
-      <a href="https://github.com/rawayan9reen" rel="noopener">GitHub</a>
-    </div>
-    <small>Status riset dan uji lab di halaman ini mencerminkan kondisi Desember 2026 dan akan diperbarui seiring hasil validasi.</small>
-  </div>
-</footer>
-
+<footer><div class="wrap foot"><span>© <span id="year"></span> RAWAYAN GREEN</span><span>CONNECTING POSSIBILITIES · INDONESIA</span></div></footer>
+<script>
+const copy={
+en:{
+navAbout:"About",navFocus:"Focus",navField:"Fieldwork",navApproach:"Approach",navDevelopment:"Development",navContact:"Contact",
+eyebrow:"Circular economy · Indonesia",heroTitle:'Turning overlooked resources into <em>new possibilities.</em>',heroText:"We explore practical ways to transform underutilized agricultural resources into new materials, products, and economic opportunities.",heroCta1:"Explore our work",heroCta2:"Who we are",heroCaption:"Field documentation · Sugar palm starch processing · Rancakalong",
+aboutKicker:"01 / About us",aboutTitle:"Rooted in real needs. Built around possibility.",aboutText:"Rawayan Green is an Indonesia-based venture exploring circular-economy solutions through the valorization of agricultural residues. We start by understanding local resources and production realities, then develop and test practical pathways to create added value.",statement:"A resource is not the end of a process. It can be the beginning of another one.",p1Title:"Grounded in local context",p1Text:"We work from the realities of agricultural processing, available materials, and the people behind them.",p2Title:"Experiment-led development",p2Text:"We use research, material testing, and small-scale trials to understand what can work.",p3Title:"Economic value creation",p3Text:"We look for pathways that connect resource efficiency with viable products and business opportunities.",
+focusKicker:"02 / Areas of focus",focusTitle:"From residue to resource.",focusText:"Our development work focuses on agricultural by-products that are often underutilized. We are investigating how these materials can support new value chains.",card1Title:"Biomass & bio-based materials",card1Text:"Exploring the conversion of agricultural residues, including sugar palm processing waste, into biomass-based products and material applications.",card2Title:"Resource utilization",card2Text:"Studying practical uses for different residue streams and how local processing systems can generate additional value.",card3Title:"Applied cultivation",card3Text:"Exploring the use of agricultural residues as cultivation substrates, including early-stage work with straw mushroom systems.",
+fieldKicker:"03 / Field documentation",fieldTitle:"The material, the process, the prototypes.",fieldText:"A look at the sugar palm starch processing context, residue fractions observed in the field, and early material experiments. These are documentary photographs from the work—not stock imagery.",cap1:"Fine screening stage · Aren starch processing",cap2:"Residue handling at the processing site",cap3:"Aren trunk grating process",cap4:"Settled residue fraction",cap5:"Fine pith / empulur sample",cap6:"Wet pith sample",cap7:"Fiber sheet experiment",cap8:"Early briquette prototype",
+approachKicker:"04 / Our approach",approachTitle:"Small trials. Useful evidence. Better decisions.",approachText:"We develop through a practical cycle that connects field observations with technical testing and market learning. Each stage is intended to reduce uncertainty before scaling.",step1Title:"Understand",step1Text:"Map local residue streams, processing practices, and unmet needs.",step2Title:"Test",step2Text:"Characterize materials and explore technical applications through trials.",step3Title:"Validate",step3Text:"Assess product performance, user needs, and potential commercial fit.",step4Title:"Develop",step4Text:"Build partnerships and repeatable models for responsible growth.",
+devKicker:"05 / Current development",devTitle:"Building evidence, one material at a time.",devText:"Our current exploration includes sugar palm processing residues and other locally available agricultural by-products. The work is at a development and validation stage.",work1:"Sugar palm residue characterization",work2:"Biomass product pathways",work3:"Residue-based mushroom cultivation",work4:"Small-scale process monitoring",statusResearch:"Research",statusDevelopment:"Development",statusExploration:"Exploration",statusPrototyping:"Prototyping",
+impactQuote:"Circular economy should create value where resources already exist.",impactKicker:"06 / Our direction",impactText:"We aim to connect resource efficiency with local economic opportunity: making better use of agricultural residues, supporting new applications, and building pathways that can be tested and improved with partners.",note:"We distinguish ongoing exploration from validated outcomes. Performance, impact, and commercial claims will be shared as supporting evidence becomes available.",
+contactKicker:"07 / Connect with us",contactTitle:"Let's explore possibilities.",contactText:"We welcome conversations with research, industry, and ecosystem partners.",contactLinkedInNote:"LinkedIn profile coming soon"
+},
+id:{
+navAbout:"Tentang",navFocus:"Fokus",navField:"Dokumentasi",navApproach:"Pendekatan",navDevelopment:"Pengembangan",navContact:"Kontak",
+eyebrow:"Ekonomi sirkular · Indonesia",heroTitle:'Mengubah sumber daya terabaikan menjadi <em>kemungkinan baru.</em>',heroText:"Kami mengeksplorasi cara-cara praktis untuk mengolah sumber daya pertanian yang belum termanfaatkan menjadi material, produk, dan peluang ekonomi baru.",heroCta1:"Lihat pekerjaan kami",heroCta2:"Tentang kami",heroCaption:"Dokumentasi lapangan · Pengolahan pati aren · Rancakalong",
+aboutKicker:"01 / Tentang kami",aboutTitle:"Berangkat dari kebutuhan nyata. Dibangun dari berbagai kemungkinan.",aboutText:"Rawayan Green adalah usaha berbasis di Indonesia yang mengeksplorasi solusi ekonomi sirkular melalui pemanfaatan residu pertanian. Kami memulai dengan memahami sumber daya lokal dan realitas proses produksi, kemudian mengembangkan serta menguji berbagai jalur penciptaan nilai tambah.",statement:"Sumber daya bukanlah akhir dari sebuah proses. Ia bisa menjadi awal dari proses lainnya.",p1Title:"Berpijak pada konteks lokal",p1Text:"Kami bekerja berdasarkan realitas pengolahan hasil pertanian, ketersediaan material, dan masyarakat yang terlibat di dalamnya.",p2Title:"Pengembangan berbasis eksperimen",p2Text:"Kami menggunakan riset, pengujian material, dan uji coba skala kecil untuk memahami apa yang berpotensi berhasil.",p3Title:"Penciptaan nilai ekonomi",p3Text:"Kami mencari jalur yang menghubungkan efisiensi sumber daya dengan produk dan peluang usaha yang layak.",
+focusKicker:"02 / Area fokus",focusTitle:"Dari residu menjadi sumber daya.",focusText:"Pengembangan kami berfokus pada hasil samping pertanian yang belum banyak dimanfaatkan. Kami mengkaji bagaimana material tersebut dapat mendukung rantai nilai baru.",card1Title:"Biomassa & material berbasis hayati",card1Text:"Mengeksplorasi konversi residu pertanian, termasuk limbah pengolahan aren, menjadi produk biomassa dan berbagai aplikasi material.",card2Title:"Pemanfaatan sumber daya",card2Text:"Mengkaji pemanfaatan praktis berbagai aliran residu dan bagaimana sistem pengolahan lokal dapat menghasilkan nilai tambah.",card3Title:"Budidaya terapan",card3Text:"Mengeksplorasi penggunaan residu pertanian sebagai media budidaya, termasuk tahap awal pengembangan sistem jamur merang.",
+fieldKicker:"03 / Dokumentasi lapangan",fieldTitle:"Material, proses, dan prototipe.",fieldText:"Dokumentasi konteks pengolahan pati aren, fraksi residu yang ditemukan di lapangan, serta eksperimen awal material. Foto-foto ini merupakan dokumentasi kegiatan, bukan gambar stok.",cap1:"Tahap penyaringan halus · Pengolahan pati aren",cap2:"Penanganan residu di lokasi pengolahan",cap3:"Proses pemarutan batang aren",cap4:"Fraksi endapan residu",cap5:"Sampel empulur halus",cap6:"Sampel empulur basah",cap7:"Eksperimen lembaran serat",cap8:"Prototipe awal briket",
+approachKicker:"04 / Pendekatan kami",approachTitle:"Uji coba kecil. Bukti yang berguna. Keputusan yang lebih baik.",approachText:"Kami mengembangkan solusi melalui siklus praktis yang menghubungkan pengamatan lapangan, pengujian teknis, dan pembelajaran pasar. Setiap tahap ditujukan untuk mengurangi ketidakpastian sebelum peningkatan skala.",step1Title:"Memahami",step1Text:"Memetakan aliran residu lokal, praktik pengolahan, dan kebutuhan yang belum terpenuhi.",step2Title:"Menguji",step2Text:"Mengkarakterisasi material dan mengeksplorasi aplikasi teknis melalui uji coba.",step3Title:"Memvalidasi",step3Text:"Menilai kinerja produk, kebutuhan pengguna, dan potensi kesesuaian pasar.",step4Title:"Mengembangkan",step4Text:"Membangun kemitraan dan model yang dapat direplikasi untuk pertumbuhan yang bertanggung jawab.",
+devKicker:"05 / Pengembangan saat ini",devTitle:"Membangun bukti, satu material pada satu waktu.",devText:"Eksplorasi kami saat ini mencakup residu pengolahan aren dan hasil samping pertanian lain yang tersedia secara lokal. Kegiatan berada pada tahap pengembangan dan validasi.",work1:"Karakterisasi residu pengolahan aren",work2:"Pengembangan jalur produk biomassa",work3:"Budidaya jamur berbasis residu",work4:"Pemantauan proses skala kecil",statusResearch:"Riset",statusDevelopment:"Pengembangan",statusExploration:"Eksplorasi",statusPrototyping:"Prototipe",
+impactQuote:"Ekonomi sirkular semestinya menciptakan nilai di tempat sumber daya itu berada.",impactKicker:"06 / Arah pengembangan",impactText:"Kami ingin menghubungkan efisiensi sumber daya dengan peluang ekonomi lokal: meningkatkan pemanfaatan residu pertanian, mendukung aplikasi baru, dan membangun jalur pengembangan yang dapat diuji serta disempurnakan bersama mitra.",note:"Kami membedakan kegiatan eksplorasi yang masih berlangsung dari hasil yang telah tervalidasi. Klaim kinerja, dampak, dan komersial akan disampaikan seiring tersedianya bukti pendukung.",
+contactKicker:"07 / Terhubung dengan kami",contactTitle:"Mari jelajahi berbagai kemungkinan.",contactText:"Kami terbuka untuk berdiskusi dengan mitra riset, industri, dan ekosistem.",contactLinkedInNote:"Profil LinkedIn menyusul"
+}};
+function setLanguage(lang){
+ const dict=copy[lang]||copy.en;
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-i18n]").forEach(el=>{
+  const key=el.getAttribute("data-i18n");
+  if(dict[key]!==undefined) el.innerHTML=dict[key];
+ });
+ document.querySelectorAll("[data-lang]").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
+ try{localStorage.setItem("rg-language",lang)}catch(e){}
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.lang)));
+document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".links").classList.remove("open")));
+document.getElementById("year").textContent=new Date().getFullYear();
+let initial="en";try{initial=localStorage.getItem("rg-language")||"en"}catch(e){}setLanguage(initial);
+</script>
 </body>
 </html>
